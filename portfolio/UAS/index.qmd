@@ -1,24 +1,41 @@
 ---
 title: "Portfolio UAS — KIPP Triune Academic Commons"
-status: "Belum dimulai"
+status: "Siap dinilai"
 ---
 
-Gunakan indeks ini untuk menghubungkan bukti kontribusi tim dan individual di repositori Triune. Bagian di bawah adalah pengelompokan bukti portfolio, bukan target karya tambahan.
+Halaman ini menghubungkan seluruh bukti kontribusi saya pada proyek kelas KIPP Triune Academic Commons di repositori resmi serta merangkum laporan akhir UAS. Seluruh karya utama artefak tetap berada di repositori resmi Triune agar tidak ada salinan ganda.
 
-**Tim, anggota/NIM, tema, repo resmi, periode dan status:** [Isi].
+**Identitas dan ringkasan proyek:**
 
+- **Tim dan pasangan:** Tim 05 (pasangan integrasi: Tim 06)
+- **Tema:** Tema 03 - AI for Academic Writing (Writing Agent)
+- **Anggota Tim 05 dan NIM:**
+  - Faiq Fadhlul Bahri (18225033) - peran K (`03.01.01` / `K-W01`)
+  - Nathanael Louis Cahyono (18225015) - peran S (`03.02.01` / `S-W01`)
+  - Michelle Nataneilla (18225071) - peran P (`03.03.01` / `P-W01`)
+  - Grasella (18225079) - peran L/C, Ketua Tim 05 (`03.04.01` / `C-W01` dan Learning Path)
+  - Dimas Nurizki Falah (18225055) - peran C (`03.04.01` / `C-W01`)
+  - Leroy Keane Muhammad Del Oro A (18225123) - peran C (`03.04.01` / `C-W01`)
+- **Repositori resmi Triune:** [azral1962/kipp-triune-academic-commons](https://github.com/azral1962/kipp-triune-academic-commons)
+- **Kontribusi utama saya:** Artefak `S-W01` (`03.02.01`: Membuat outline dari pertanyaan penelitian) pada [PR #44](https://github.com/azral1962/kipp-triune-academic-commons/pull/44)
+- **Periode kerja:** Pilot 21 hari (November sampai Desember 2026)
+- **Status aktual:** Artefak `S-W01` pada PR #44 sudah berstatus `reviewed` (disetujui reviewer Tim 06 dan lolos validasi skrip lokal), saat ini menunggu persetujuan workflow dan merge dari pengelola repositori. Status halaman portfolio: **Siap dinilai**.
+
+## Daftar halaman portfolio dan laporan UAS
 
 - [Penugasan dan Kontribusi](01-penugasan-kontribusi.qmd)
 - [Review, Uji Pengguna, dan Revisi](02-review-dan-uji.qmd)
 - [Showcase dan Hasil](03-showcase.qmd)
 - [Refleksi Individual](04-refleksi-individual.qmd)
+- [Paper Laporan Artefak S-W01](paper.qmd)
+- [Slides Presentasi Artefak S-W01](slides.qmd)
 
 ## Pemeriksaan submisi
 
-- [ ] ID penugasan, Issue, PR dan kontribusi setiap anggota dapat ditelusuri.
-- [ ] Review tim lain, uji pengguna, perubahan dan validasi tercatat; status PR akurat.
-- [ ] Bukti showcase dan refleksi seluruh anggota tersedia.
-- [ ] Assessor dapat membuka tautan; data sensitif tidak dipublikasikan.
-- [ ] Ubah metadata status menjadi **Siap dinilai** dan kirim indeks melalui kanal kelas.
+- [x] ID penugasan (`S-W01` / `03.02.01`), branch, PR #44, dan kontribusi pribadi dapat ditelusuri.
+- [x] Review lintas tim dari Tim 06, uji internal, uji pengguna eksternal (`U01`), revisi, dan hasil validasi skrip tercatat sesuai status aktual PR.
+- [x] Rancangan bahan showcase (TAIDA, PUDAL, peran II/CI/AI), paper, slides, dan refleksi individual tersedia.
+- [x] Tautan repositori dan PR dapat dibuka oleh assessor, serta tidak ada data pribadi sensitif atau identitas penguji yang dipublikasikan.
+- [x] Metadata status diubah menjadi **Siap dinilai** dan siap dikirim melalui kanal kelas.
 
 [Panduan UAS](../../lk/lk-UAS/index.qmd) · [Penilaian](../../assessment/uas.qmd)

@@ -268,8 +268,15 @@ ul.task-list li input[type="checkbox"] {
 </nav>
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
-        
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Di halaman ini</h2>
+   
+  <ul>
+  <li><a href="#sumber-yang-diperiksa" id="toc-sumber-yang-diperiksa" class="nav-link active" data-scroll-target="#sumber-yang-diperiksa">Sumber yang diperiksa</a></li>
+  <li><a href="#deklarasi-penggunaan-ai-dan-privasi" id="toc-deklarasi-penggunaan-ai-dan-privasi" class="nav-link" data-scroll-target="#deklarasi-penggunaan-ai-dan-privasi">Deklarasi penggunaan AI dan privasi</a></li>
+  </ul>
+</nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
@@ -294,14 +301,8 @@ ul.task-list li input[type="checkbox"] {
 
 
 <p><a href="../../portfolio/UAS/index.html">Indeks</a> · <a href="../../examples/UAS/02-review-dan-uji.html">Contoh</a></p>
-<p><strong>ID artefak, PR, dan hasil validasi:</strong> [Tautkan].</p>
+<p><strong>ID artefak, PR, dan hasil validasi:</strong> <code>S-W01</code> (<code>03.02.01</code>), diajukan pada <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/44">PR #44</a> dari branch <code>tim-05/S-W01-outline-penelitian</code>. Hasil pemeriksaan lokal di repositori resmi: - <code>python scripts/build_catalog.py</code>: berhasil memperbarui <code>catalog.qmd</code> untuk 42 artefak. - <code>python scripts/check_artifacts.py</code>: <code>PASS</code> (42 artefak dan 6 learning paths konsisten). - <code>python scripts/check_portal.py</code>: <code>PASS</code> (42 jalur artefak dan ikatan portal terpadu valid). - Status GitHub PR #44: <code>No conflicts with base branch</code>, workflow validasi otomatis menunggu persetujuan maintainer (<code>1 workflow awaiting approval</code>).</p>
 <table class="caption-top table">
-<colgroup>
-<col style="width: 25%">
-<col style="width: 25%">
-<col style="width: 25%">
-<col style="width: 25%">
-</colgroup>
 <thead>
 <tr class="header">
 <th>Bukti</th>
@@ -312,22 +313,52 @@ ul.task-list li input[type="checkbox"] {
 </thead>
 <tbody>
 <tr class="odd">
-<td>Review lintas tim</td>
-<td>[Isi reviewer, tanggal, komentar substantif]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
+<td>Review lintas tim (diterima pada <code>S-W01</code>)</td>
+<td>Review oleh Omerio Orlando Manalu (Tim 06) pada 6 Desember 2026 berstatus <em>Request changes</em>. Blocker privasi: nama asli penguji eksternal dan nama panggilannya wajib dianonimkan menjadi <code>U01 (Tim 03)</code> sesuai aturan tugas meskipun ada izin. Catatan minor: bagian Tautan PR/Issue masih berupa kalimat penanda, dan penyebutan nama panggilan reviewer perlu diseragamkan menjadi “Omerio”.</td>
+<td>Seluruh masukan diperbaiki pada branch yang sama: identitas penguji diubah menjadi <code>U01 (Tim 03)</code> pada bagian bukti uji, temuan revisi, dan catatan etika data. Tautan PR #44 ditambahkan dan nama reviewer diseragamkan menjadi Omerio. Setelah pengecekan ulang dan persetujuan reviewer, status <code>S-W01</code> diperbarui menjadi <code>reviewed</code> bersama <code>ARTIFACT_REGISTER.csv</code> dan <code>catalog.qmd</code>.</td>
+<td>Reviewer: Omerio Orlando Manalu (Tim 06). Penulis revisi: Nathanael Louis Cahyono (Tim 05). Tautan: <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/44">PR #44</a></td>
+</tr>
+<tr class="even">
+<td>Review lintas tim (diberikan pada <code>S-W02</code>)</td>
+<td>Saya meninjau <code>topics/03-academic-writing/02-skills/03-02-02-s-w02.qmd</code> pada 6 Desember 2026 dengan status <em>Request changes</em>. Temuan utama: ketidaksinkronan status uji antara YAML dan bagian Catatan AI, target koherensi antarparagraf belum masuk ke langkah praktikum, Langkah 4 belum menautkan <code>P-W02</code>, contoh sitasi masih berupa penanda placeholder, dan rubrik belum memuat patokan lulus.</td>
+<td>Memberikan saran perbaikan konkret per lokasi file agar sejalan dengan <code>QUALITY_GATE.md</code>, <code>C-W01</code>, dan Learning Path Tema 03. Seluruh masukan telah ditindaklanjuti dan diperbaiki oleh penulis <code>S-W02</code> pada PR #42 hingga menjadi versi final.</td>
+<td>Reviewer: Nathanael Louis Cahyono (Tim 05) untuk Omerio Orlando Manalu (Tim 06) pada <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/42">PR #42</a> (<a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/42#pullrequestreview-6210138547">tautan review saya</a>)</td>
+</tr>
+<tr class="odd">
+<td>Uji internal (pembuat)</td>
+<td>Saat menjalankan langsung Langkah 1 sampai 6 pada satu topik esai pendek sekitar 1.000 kata, terlihat bahwa Argumen 1 dan Argumen 2 berisiko terasa mirip karena sama-sama menyoroti dampak ketergantungan AI.</td>
+<td>Fokus keduanya dipisahkan tegas pada contoh <code>Outline v2</code>: Argumen 1 membahas proses belajar (latihan mengingat dan bernalar), sedangkan Argumen 2 membahas mutu hasil tulisan (kesalahan tersembunyi pada draf AI).</td>
+<td>Nathanael Louis Cahyono (Tim 05), tercatat pada bagian Contoh masukan dan hasil serta Peer review di <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/44">PR #44</a></td>
 </tr>
 <tr class="even">
 <td>Uji pengguna di luar tim</td>
-<td>[Isi tugas, minimal 2 pengguna, hasil dan batas uji]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
+<td>Diuji oleh <code>U01 (Tim 03)</code> dari tema berbeda (AI for Literature Research) pada 6 Desember 2026. Tugas: menjalankan Langkah 1 sampai 5 Latihan mandiri Opsi A (kuliah daring vs tatap muka) tanpa AI selama 35 menit. Hasil: skor rubrik mandiri 15 dari 16 (Fokus 4, Struktur 4, Kelayakan rencana bukti 3, Argumen tandingan dan kemandirian 4). Bagian membingungkan: di awal Langkah 3, penguji sempat tertukar antara kolom “penalaran penghubung” dan kolom “rencana bukti” di Langkah 4 sehingga hampir memasukkan judul jurnal di keduanya.</td>
+<td>Menambahkan kalimat penegasan pada Langkah 3 agar pengguna cukup menuliskan alasan logis terlebih dahulu tanpa mencantumkan judul jurnal atau angka sumber, karena pencarian bukti dilakukan terpisah pada Langkah 4. Batas uji yang dinyatakan jujur: <code>S-W01</code> baru diuji oleh 1 penguji eksternal pada satu skenario esai pendek sekitar 1.000 kata, sedangkan uji lanjutan tingkat paket tema (target minimal 2 pengguna) dikoordinasikan bersama Tim 05 dan Tim 06.</td>
+<td>Penguji: <code>U01 (Tim 03)</code>. Penulis revisi: Nathanael Louis Cahyono (Tim 05). Tercatat di <code>03-02-01-s-w01.qmd</code> pada <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/44">PR #44</a></td>
 </tr>
 </tbody>
 </table>
-<p>Cantumkan sumber yang diperiksa dan deklarasi AI: alat, tujuan, keluaran yang dipakai/ditolak, pemeriksaan manusia dan keterbatasan. Jangan publikasikan data pribadi atau materi tanpa izin.</p>
+<section id="sumber-yang-diperiksa" class="level2">
+<h2 class="anchored" data-anchor-id="sumber-yang-diperiksa">Sumber yang diperiksa</h2>
+<p>Seluruh rujukan utama pada <code>S-W01</code> telah dibuka langsung dan diverifikasi tautan atau DOI-nya:</p>
+<ol type="1">
+<li>Purdue Online Writing Lab (t.t.), <em>Toulmin Argument</em> (<a href="https://owl.purdue.edu/owl/general_writing/academic_writing/historical_perspectives_on_argumentation/toulmin_argument.html">tautan Purdue OWL</a>), dipakai sebagai acuan unsur klaim, bukti, penalaran penghubung, pembatas, dan sanggahan.</li>
+<li>Miao, F., dan Holmes, W. (2023), <em>Guidance for Generative AI in Education and Research</em>, UNESCO (<a href="https://doi.org/10.54675/EWZM9535">DOI: 10.54675/EWZM9535</a>), dipakai sebagai acuan prinsip pendidikan AI yang berpusat pada manusia, transparansi, dan verifikasi manusia.</li>
+<li>Roediger, H. L., dan Karpicke, J. D. (2006), <em>Test-Enhanced Learning: Taking Memory Tests Improves Long-Term Retention</em>, Psychological Science, 17(3), 249-255 (<a href="https://doi.org/10.1111/j.1467-9280.2006.01693.x">DOI: 10.1111/j.1467-9280.2006.01693.x</a>), dipakai sebagai dasar bukti konsep <em>retrieval practice</em>.</li>
+<li>Rujukan internal repositori: <code>learning-paths/03-academic-writing.qmd</code> dan <code>topics/03-academic-writing/04-case-studies/03-04-01-c-w01.qmd</code>.</li>
+</ol>
+</section>
+<section id="deklarasi-penggunaan-ai-dan-privasi" class="level2">
+<h2 class="anchored" data-anchor-id="deklarasi-penggunaan-ai-dan-privasi">Deklarasi penggunaan AI dan privasi</h2>
+<ul>
+<li><strong>Alat dan tujuan:</strong> Generative AI digunakan sebagai asisten untuk membantu merapikan struktur draf tutorial <code>S-W01</code>, menyusun variasi soal latihan, dan memeriksa keterbacaan tabel.</li>
+<li><strong>Keluaran yang dipakai dan ditolak:</strong> Struktur alur awal dan variasi pertanyaan latihan dipakai setelah disunting ulang. Usulan isi yang melebar dari ruang lingkup esai pendek (seperti penambahan subbab sejarah AI di contoh outline) serta klaim tanpa rujukan primer ditolak.</li>
+<li><strong>Pemeriksaan manusia:</strong> Saya menyelaraskan seluruh langkah dengan aturan <code>Outline v1</code> mandiri tanpa AI pada Learning Path Tema 03, mengecek langsung tautan dan DOI setiap sumber, menjalankan sendiri Langkah 1 sampai 6, menjalankan skrip validasi repositori, serta menyunting gaya bahasa agar ringkas dan praktis.</li>
+<li><strong>Privasi dan keterbatasan:</strong> Tidak ada NIM, kontak, isi percakapan pribadi, atau dokumen rahasia yang dimasukkan ke layanan AI maupun dipublikasikan. Identitas penguji disamarkan menjadi <code>U01 (Tim 03)</code>. Keterbatasan yang tersisa adalah contoh praktikum baru diuji pada satu skenario esai pendek sekitar 1.000 kata dan satu penguji eksternal, sehingga untuk karya panjang seperti skripsi langkah pemetaan perlu diulang per bab.</li>
+</ul>
 
 
+</section>
 
 <a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Kembali ke atas</a></main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">

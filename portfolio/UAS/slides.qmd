@@ -1,0 +1,140 @@
+---
+title: "Artefak S-W01: Membuat Outline dari Pertanyaan Penelitian"
+subtitle: "UAS KIPP Triune Academic Commons · Tim 05 (Tema 03: AI for Academic Writing)"
+author: "Nathanael Louis Cahyono (18225015)"
+date: "2026-12-06"
+format:
+  revealjs:
+    theme: simple
+    slide-number: true
+    transition: slide
+    scrollable: true
+    center: false
+---
+
+## Target & Attention: Masalah Nyata Mahasiswa S1
+
+**Target pengguna:** Mahasiswa S1 (tahun 1 sampai 3) yang menyusun esai atau makalah pendek (800 sampai 1.500 kata).
+
+**Masalah yang sering terjadi:**
+
+- Langsung mengetik paragraf panjang atau menyalin kerangka mentah dari AI tanpa tesis tegas.
+- Isi tulisan mudah melebar, alur meloncat, dan klaim tidak punya rencana bukti nyata.
+- Bukti dari Tema 03:
+  - Wawancara `R01`, `R02`, `R03` (Tim 06): sulit mencari sumber pas dan risiko sitasi karangan AI.
+  - Kasus `C-W01`: draf AI yang tampak rapi ternyata menyimpan **9 kesalahan serius**.
+  - Kondisi awal penguji `U01`: terbiasa langsung membuat daftar subbab umum tanpa tesis dan argumen tandingan.
+
+## Posisi S-W01 dalam Alur Belajar Tema 03 (PUDAL)
+
+Artefak **`S-W01` (`03.02.01`)** mengisi **Sesi 2 tahap Decide (40 menit)** sebelum pengguna memakai prompt AI.
+
+| Tahap PUDAL | Artefak | Aktivitas Pengguna |
+|---|---|---|
+| Perceive | `C-W01` | Mengenali bahaya draf instan AI |
+| Understand | `K-W01`, `K-W02` | Memahami struktur argumen, sitasi, dan batas AI |
+| **Decide** | **`S-W01` -> `P-W01`** | **Susun `Outline v1` mandiri tanpa AI -> uji kritik ke `Outline v2`** |
+| Act | `S-W02`, `P-W02` | Menulis draf dan merevisi koherensi paragraf |
+| Learn | `C-W01`, `K-W02` | Mengisi tabel jejak perbaikan dan review teman |
+
+*Aturan kunci Tema 03:* selalu kerjakan Skill (`S`) mandiri dulu sebelum meminta kritik Prompt (`P`).
+
+## Interest: Solusi 6 Langkah Praktikum S-W01
+
+**Langkah 1 sampai 5 wajib dikerjakan tanpa bantuan AI (40 menit):**
+
+1. **Persempit pertanyaan penelitian (5 menit):** ubah pertanyaan umum menjadi pertanyaan yang dapat diperdebatkan.
+2. **Tetapkan pembaca, batas, dan tesis (8 menit):** tulis 1 sampai 2 kalimat posisi tegas, hindari kalimat netral.
+3. **Pecah tesis jadi argumen (10 menit):** minimal 3 klaim pendukung, penalaran penghubung logis, dan 1 argumen tandingan.
+4. **Petakan rencana bukti (7 menit):** cek ketersediaan sumber nyata di Google Scholar atau portal kampus.
+5. **Susun `Outline v1` (10 menit):** lengkapi kalimat inti (*topic sentence*) dari Pendahuluan sampai Kesimpulan.
+6. **Uji kritik di `P-W01` -> `Outline v2`:** AI hanya memberi pertanyaan kritis, manusia memutuskan saran diterima atau ditolak.
+
+## Landasan Konsep & Referensi Terverifikasi
+
+Seluruh prinsip praktikum di `S-W01` bertumpu pada rujukan yang dibuka dan dicek langsung tautan atau DOI-nya:
+
+- **Kerangka Toulmin (Purdue OWL, t.t.):** menghubungkan klaim, bukti, penalaran penghubung (*warrant*), pembatas, dan sanggahan.
+- **Retrieval Practice (Roediger & Karpicke, 2006):** menyusun gagasan sendiri di `Outline v1` melatih pemahaman aktif dibanding membaca pasif hasil AI.
+- **Pendekatan Berpusat pada Manusia (Miao & Holmes, UNESCO 2023):** menjaga kendali manusia, transparansi penggunaan AI, dan kewajiban verifikasi.
+- **Integrasi Internal:** selaras dengan `learning-paths/03-academic-writing.qmd` dan studi kasus `C-W01`.
+
+## Demonstrasi: Dari Pertanyaan Mentah ke Outline v1
+
+**Contoh skenario esai pendek (~1.000 kata):**
+
+- **Pertanyaan mentah:** *"Bagaimana dampak penggunaan generative AI bagi mahasiswa di kampus?"*
+- **Hasil Langkah 1:** *"Kapan penggunaan generative AI dapat dibenarkan dalam tugas akademik mahasiswa S1 yang bertujuan melatih kemampuan bernalar?"*
+- **Struktur `Outline v1` yang dihasilkan:**
+  - **Tesis:** bedakan bantuan AI menurut tujuan tugas (pendamping kritik untuk latihan penalaran, lebih luas pada tugas teknis dengan verifikasi manusia).
+  - **Argumen 1:** proses belajar butuh usaha aktif (*retrieval practice*, Roediger & Karpicke 2006).
+  - **Argumen 2:** kualitas draf instan berbeda dengan kemampuan menulis mandiri (9 kesalahan pada `C-W01`).
+  - **Argumen 3:** pembagian peran proporsional menjaga tanggung jawab intelektual (UNESCO 2023).
+  - **Argumen Tandingan:** keberatan soal kesulitan memulai tulisan dijawab dengan dukungan bertahap (*scaffolding*).
+
+## Keputusan Manusia: Outline v1 menuju Outline v2
+
+AI berperan sebagai pengkritik di Langkah 6, tetapi keputusan akhir tetap dicatat oleh penulis:
+
+| Masukan Saat Uji Outline | Keputusan | Alasan Manusia |
+|---|---|---|
+| Argumen 1 dan Argumen 2 berisiko terasa mirip karena sama-sama membahas ketergantungan AI | **Diterima** | Fokus dipisahkan tegas: Argumen 1 soal **proses belajar**, Argumen 2 soal **mutu draf** |
+| Tambah subbab sejarah perkembangan AI sejak 1950 di Pendahuluan | **Ditolak** | Tidak menjawab pertanyaan penelitian dan menghabiskan jatah kata esai 1.000 kata |
+
+*Desire:* mahasiswa punya kerangka yang terverifikasi, paham isinya sendiri, dan siap menjelaskan alasan tiap revisi.
+
+## Bukti Uji Internal & Uji Pengguna Eksternal (U01)
+
+**1. Uji Internal (Pembuat):**
+
+- Menjalankan langsung Langkah 1 sampai 6 pada contoh esai 1.000 kata.
+- Hasil revisi: memisahkan fokus Argumen 1 dan Argumen 2 agar tidak tumpang tindih.
+
+**2. Uji Pengguna Eksternal (6 Desember 2026):**
+
+- **Penguji:** `U01 (Tim 03, Tema AI for Literature Research)`.
+- **Tugas:** Latihan mandiri Opsi A (kuliah daring vs tatap muka), Langkah 1 sampai 5 tanpa AI selama 35 menit.
+- **Skor rubrik mandiri:** **15 dari 16** (Fokus 4, Struktur 4, Rencana bukti 3, Argumen tandingan & kemandirian 4).
+- **Temuan lapangan:** di awal Langkah 3, penguji sempat bingung membedakan kolom *"penalaran penghubung"* dan *"rencana bukti"* di Langkah 4.
+- **Revisi nyata:** menambahkan penegasan di Langkah 3 untuk menulis alasan logis dulu tanpa judul jurnal sebelum mencari sumber di Langkah 4.
+
+## Peer Review Lintas Tim & Validasi PR #44
+
+**Review diterima dari Omerio Orlando Manalu (Tim 06) pada 6 Desember 2026 (*Request changes*):**
+
+- **Blocker privasi:** anonimkan penguji eksternal menjadi `U01 (Tim 03)` meskipun sudah ada izin.
+- **Catatan minor:** perbarui tautan PR `#44` dan seragamkan penyebutan nama reviewer menjadi "Omerio".
+- **Hasil:** seluruh perbaikan dikirim di branch yang sama, disetujui (*Approved*), lalu status `S-W01` diselaraskan ke `reviewed` pada YAML, `ARTIFACT_REGISTER.csv`, dan `catalog.qmd`.
+
+**Kontribusi review balik & validasi teknis:**
+
+- Memberikan [review konstruktif](https://github.com/azral1962/kipp-triune-academic-commons/pull/42#pullrequestreview-6210138547) untuk [PR #42 (`S-W02`)](https://github.com/azral1962/kipp-triune-academic-commons/pull/42) Tim 06 (sinkronisasi YAML, koherensi antarparagraf, tautan `P-W02`, dan rubrik), yang telah diperbaiki penulisnya hingga versi final.
+- Validasi lokal: `build_catalog.py`, `check_artifacts.py`, dan `check_portal.py` seluruhnya **PASS** (PR `#44` tanpa konflik, menunggu persetujuan workflow & merge maintainer).
+
+## Peran II, CI, AI, Keterbatasan, & Etika
+
+**Pembagian Triune Intelligence pada `S-W01`:**
+
+- **Individual Intelligence (II):** merumuskan langkah, menyusun contoh `Outline v1`, cek DOI sumber asli, dan memutuskan revisi `Outline v2`.
+- **Collective Intelligence (CI):** penyelarasan dengan Learning Path & `C-W01` Tim 05, uji coba `U01 (Tim 03)`, dan peer review silang dengan Tim 06.
+- **Artificial Intelligence (AI):** asisten perapian struktur draf, variasi soal latihan, dan pelatih kritik Langkah 6 (bukan penulis tesis atau sumber sitasi).
+
+**Keterbatasan & Privasi:**
+
+- Baru diuji pada 1 skenario esai pendek (~1.000 kata) dan 1 penguji eksternal. Untuk skripsi atau karya panjang, langkah perlu diulang per bab.
+- Tidak ada NIM orang lain, kontak, atau percakapan privat yang diunggah ke AI maupun GitHub.
+
+## Action: Coba Sekarang & Tautan Kontribusi
+
+**Tantangan cepat 5 menit untuk audiens showcase:**
+
+1. Pilih pertanyaan mentah Opsi A (*"Apakah kuliah daring lebih efektif dibandingkan kuliah tatap muka?"*).
+2. Jalankan Langkah 1 dan Langkah 2 tanpa AI: persempit menjadi 1 pertanyaan spesifik + 1 kalimat tesis tegas.
+3. Beri masukan atau saran perbaikan melalui kolom komentar PR `#44`.
+
+**Tautan bukti & navigasi:**
+
+- Pull Request Utama: [PR #44 (S-W01, status reviewed)](https://github.com/azral1962/kipp-triune-academic-commons/pull/44)
+- Bukti Peer Review Lintas Tim: [Review saya pada PR #42 (S-W02)](https://github.com/azral1962/kipp-triune-academic-commons/pull/42#pullrequestreview-6210138547)
+- Laporan Lengkap: [Paper Artefak S-W01](paper.qmd)
+- Indeks Portofolio: [Kembali ke Portfolio UAS](index.qmd)
