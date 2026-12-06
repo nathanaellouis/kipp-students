@@ -47,7 +47,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../site_libs/bootstrap/bootstrap-8b3a920fafb54332ec0d8e7c11530369.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-8417ab08df2eb038244ed910aa160236.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -269,8 +269,14 @@ ul.task-list li input[type="checkbox"] {
 </nav>
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
-        
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Di halaman ini</h2>
+   
+  <ul>
+  <li><a href="#rincian-kontribusi-individual-saya" id="toc-rincian-kontribusi-individual-saya" class="nav-link active" data-scroll-target="#rincian-kontribusi-individual-saya">Rincian kontribusi individual saya</a></li>
+  </ul>
+</nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content" tabindex="-1">
@@ -295,15 +301,8 @@ ul.task-list li input[type="checkbox"] {
 
 
 <p><a href="../../portfolio/UAS/index.html">Indeks</a> · <a href="../../examples/UAS/01-penugasan-kontribusi.html">Contoh</a></p>
-<p><strong>Tim, tema, periode dan tautan repo resmi:</strong> [Isi].</p>
+<p><strong>Tim, tema, periode dan tautan repo resmi:</strong> Tim 05 (pasangan Tim 06), Tema 03 - AI for Academic Writing (Writing Agent), periode pilot 21 hari (November sampai Desember 2026), repositori resmi <a href="https://github.com/azral1962/kipp-triune-academic-commons">azral1962/kipp-triune-academic-commons</a>.</p>
 <table class="caption-top table">
-<colgroup>
-<col style="width: 20%">
-<col style="width: 20%">
-<col style="width: 20%">
-<col style="width: 20%">
-<col style="width: 20%">
-</colgroup>
 <thead>
 <tr class="header">
 <th>ID artefak / alur belajar</th>
@@ -315,17 +314,32 @@ ul.task-list li input[type="checkbox"] {
 </thead>
 <tbody>
 <tr class="odd">
-<td>[Isi]</td>
-<td>[Ringkas temuan minimal 3 calon pengguna per tim]</td>
-<td>[Isi]</td>
-<td>[Tautkan]</td>
-<td>[Isi status dan kendala]</td>
+<td><code>S-W01</code> (<code>03.02.01</code>) - Membuat outline dari pertanyaan penelitian (<code>topics/03-academic-writing/02-skills/03-02-01-s-w01.qmd</code>)</td>
+<td>Mahasiswa S1 sering langsung menulis paragraf panjang atau menyalin kerangka mentah dari AI tanpa tesis tegas dan rencana bukti. Dasar kebutuhan mengacu pada rangkuman wawancara 3 mahasiswa luar tim (<code>R01</code>, <code>R02</code>, <code>R03</code>) dari tim pasangan Tim 06 (keluhan soal mencari dan memeriksa sitasi serta sitasi buatan AI), temuan 9 kesalahan draf AI pada kasus <code>C-W01</code>, serta kondisi awal penguji <code>U01</code> (Tim 03) yang biasanya langsung membuat daftar subbab umum tanpa tesis dan argumen tandingan.</td>
+<td>Nathanael Louis Cahyono (18225015) sebagai penanggung jawab utama peran Skill (S) untuk <code>S-W01</code>, berkoordinasi dengan Grasella (Ketua Tim 05) dan Omerio Orlando Manalu (Tim 06, pemilik <code>S-W02</code>).</td>
+<td>Branch <code>tim-05/S-W01-outline-penelitian</code> pada <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/44">PR #44</a></td>
+<td><code>reviewed</code> pada PR #44 (disetujui reviewer Tim 06, <code>ARTIFACT_REGISTER.csv</code> dan <code>catalog.qmd</code> sudah diselaraskan, lolos <code>check_artifacts.py</code> dan <code>check_portal.py</code>). Kendala aktual: workflow GitHub Actions menunggu persetujuan maintainer (<code>1 workflow awaiting approval</code>) dan PR masih menunggu merge ke <code>main</code>.</td>
+</tr>
+<tr class="even">
+<td>Paket Tim 05 dan Integrasi Tema 03 (<code>K-W01</code>, <code>P-W01</code>, <code>C-W01</code>, dan <code>learning-paths/03-academic-writing.qmd</code>)</td>
+<td>Mahasiswa membutuhkan alur belajar esai pendek (800 sampai 1.500 kata) yang menempatkan AI sebagai pendamping kritik, bukan penulis pengganti, dengan aturan <code>Outline v1</code> mandiri sebelum memakai prompt <code>P-W01</code>.</td>
+<td>Faiq Fadhlul Bahri (<code>18225033</code>, K: <code>K-W01</code>), Nathanael Louis Cahyono (<code>18225015</code>, S: <code>S-W01</code>), Michelle Nataneilla (<code>18225071</code>, P: <code>P-W01</code>), Grasella (<code>18225079</code>, L/C: Ketua Tim 05, <code>C-W01</code> dan Learning Path), Dimas Nurizki Falah (<code>18225055</code>, C: <code>C-W01</code>), Leroy Keane Muhammad Del Oro A (<code>18225123</code>, C: <code>C-W01</code>).</td>
+<td>Kasus bersama <code>C-W01</code> pada <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/2">PR #2</a> dan rute belajar di <code>learning-paths/03-academic-writing.qmd</code></td>
+<td>Draf Learning Path dan <code>C-W01</code> sudah tersedia dan dipakai sebagai acuan integrasi agar istilah, estimasi waktu 40 menit (Sesi 2 tahap Decide), serta contoh <code>Outline v1</code> sampai <code>v2</code> di <code>S-W01</code> menyambung dengan modul tim.</td>
 </tr>
 </tbody>
 </table>
-<p>Cantumkan bagian yang Anda kerjakan dan tautkan perubahan yang dapat diperiksa. Status PR dan status review ditulis sesuai kenyataan.</p>
+<section id="rincian-kontribusi-individual-saya" class="level2">
+<h2 class="anchored" data-anchor-id="rincian-kontribusi-individual-saya">Rincian kontribusi individual saya</h2>
+<p>Sebagai penanggung jawab <code>S-W01</code>, pekerjaan yang saya kerjakan langsung dan dapat ditelusuri di GitHub meliputi:</p>
+<ol type="1">
+<li><strong>Menyusun penuh berkas <code>topics/03-academic-writing/02-skills/03-02-01-s-w01.qmd</code>:</strong> mengisi kompetensi target, prasyarat belajar, alat gratis, aturan data aman, prosedur praktikum 6 langkah (Langkah 1 sampai 5 wajib mandiri tanpa AI), contoh konkret satu topik esai sekitar 1.000 kata (perbaikan pertanyaan, tabel klaim-penalaran-bukti, <code>Outline v1</code>, dan tabel keputusan revisi ke <code>Outline v2</code>), checklist verifikasi, tabel kesalahan umum, latihan mandiri (Opsi A dan Opsi B) beserta rubrik skor 4 sampai 16, rujukan terverifikasi, catatan penggunaan AI, serta dokumentasi uji dan review.</li>
+<li><strong>Menyelaraskan status dan metadata repositori:</strong> setelah revisi pada PR #44 disetujui reviewer, saya memperbarui status <code>S-W01</code> menjadi <code>reviewed</code> pada YAML halaman dan baris <code>S-W01</code> di <code>ARTIFACT_REGISTER.csv</code>, lalu menjalankan <code>python scripts/build_catalog.py</code> sehingga <code>catalog.qmd</code> ikut diperbarui dan lulus seluruh skrip pengecekan.</li>
+<li><strong>Memberikan peer review lintas tim:</strong> meninjau <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/42">PR #42 (<code>S-W02</code>)</a> (<code>03.02.02</code>: Revisi paragraf, koherensi, dan argumentasi) milik Omerio Orlando Manalu (Tim 06) melalui <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/42#pullrequestreview-6210138547">komentar review saya</a> dengan masukan spesifik pada sinkronisasi status uji, koherensi antarparagraf, tautan ke <code>P-W02</code>, dan rubrik latihan, yang telah ditindaklanjuti penulisnya hingga menjadi versi final.</li>
+</ol>
 
 
+</section>
 
 <a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Kembali ke atas</a></main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
