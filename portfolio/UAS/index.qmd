@@ -19,7 +19,7 @@ Halaman ini menghubungkan seluruh bukti kontribusi saya pada proyek kelas KIPP T
 - **Repositori resmi Triune:** [azral1962/kipp-triune-academic-commons](https://github.com/azral1962/kipp-triune-academic-commons)
 - **Kontribusi utama saya:** Artefak `S-W01` (`03.02.01`: Membuat outline dari pertanyaan penelitian) pada [PR #44](https://github.com/azral1962/kipp-triune-academic-commons/pull/44)
 - **Periode kerja:** Pilot 21 hari (November sampai Desember 2026)
-- **Status aktual:** Artefak `S-W01` pada PR #44 sudah berstatus `reviewed` (disetujui reviewer Tim 06 dan lolos validasi skrip lokal), saat ini menunggu persetujuan workflow dan merge dari pengelola repositori. Status halaman portfolio: **Siap dinilai**.
+- **Status aktual:** Artefak `S-W01` pada PR #44 sudah berstatus `reviewed` (disetujui reviewer Tim 06 dan lolos validasi skrip lokal) serta telah resmi di-merge ke branch `main` oleh pengelola repositori (commit `4b9399d`). Status halaman portfolio: **Siap dinilai**.
 
 ## Daftar halaman portfolio dan laporan UAS
 

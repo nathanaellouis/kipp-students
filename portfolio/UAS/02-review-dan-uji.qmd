@@ -8,7 +8,7 @@ title: "Review, Uji Pengguna, dan Revisi"
 - `python scripts/build_catalog.py`: berhasil memperbarui `catalog.qmd` untuk 42 artefak.
 - `python scripts/check_artifacts.py`: `PASS` (42 artefak dan 6 learning paths konsisten).
 - `python scripts/check_portal.py`: `PASS` (42 jalur artefak dan ikatan portal terpadu valid).
-- Status GitHub PR #44: `No conflicts with base branch`, workflow validasi otomatis menunggu persetujuan maintainer (`1 workflow awaiting approval`).
+- Status GitHub PR #44: **Merged** ke branch `main` oleh pengelola repositori (commit `4b9399d`).
 
 | Bukti | Temuan/masukan | Tindakan dan hasil revisi | Kontributor dan tautan |
 |---|---|---|---|
