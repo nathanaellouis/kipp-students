@@ -27,14 +27,14 @@ Halaman ini menghubungkan seluruh bukti kontribusi saya pada proyek kelas KIPP T
 - [Review, Uji Pengguna, dan Revisi](02-review-dan-uji.qmd)
 - [Showcase dan Hasil](03-showcase.qmd)
 - [Refleksi Individual](04-refleksi-individual.qmd)
-- [Paper Laporan Artefak S-W01](paper.qmd)
-- [Slides Presentasi Artefak S-W01](slides.qmd)
+- [Paper TAIDA Artefak S-W01](paper.qmd)
+- [Slides Presentasi 5 Menit TAIDA S-W01](slides.qmd)
 
 ## Pemeriksaan submisi
 
 - [x] ID penugasan (`S-W01` / `03.02.01`), branch, PR #44, dan kontribusi pribadi dapat ditelusuri.
 - [x] Review lintas tim dari Tim 06, uji internal, uji pengguna eksternal (`U01`), revisi, dan hasil validasi skrip tercatat sesuai status aktual PR.
-- [x] Rancangan bahan showcase (TAIDA, PUDAL, peran II/CI/AI), paper, slides, dan refleksi individual tersedia.
+- [x] Rancangan bahan showcase (TAIDA, PUDAL, peran II/CI/AI), paper TAIDA, slides 5 menit dengan diagram Mermaid, dan refleksi individual tersedia.
 - [x] Tautan repositori dan PR dapat dibuka oleh assessor, serta tidak ada data pribadi sensitif atau identitas penguji yang dipublikasikan.
 - [x] Metadata status diubah menjadi **Siap dinilai** dan siap dikirim melalui kanal kelas.
 

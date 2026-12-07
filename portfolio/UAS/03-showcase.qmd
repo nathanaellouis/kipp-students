@@ -8,35 +8,40 @@ title: "Showcase dan Hasil"
 
 - Artefak utama `S-W01` (`03.02.01`): [PR #44 (`topics/03-academic-writing/02-skills/03-02-01-s-w01.qmd`)](https://github.com/azral1962/kipp-triune-academic-commons/pull/44)
 - Katalog dan register repositori: `catalog.qmd` dan `ARTIFACT_REGISTER.csv` pada [azral1962/kipp-triune-academic-commons](https://github.com/azral1962/kipp-triune-academic-commons)
-- Laporan tertulis dan dek presentasi showcase: [Paper Artefak S-W01](paper.qmd) dan [Slides Presentasi S-W01](slides.qmd)
+- Laporan tertulis dan dek presentasi individu: [Paper TAIDA Artefak S-W01](paper.qmd) dan [Slides Presentasi 5 Menit TAIDA S-W01](slides.qmd)
 
 ## Alur penyajian TAIDA untuk S-W01 (bagian Writing Agent)
 
 | Tahap TAIDA | Penyajian dalam showcase |
 |---|---|
-| **Target** | Mahasiswa S1 tahun 1 sampai 3 yang sedang menyusun esai atau makalah pendek (800 sampai 1.500 kata) dan ingin tulisannya tetap runtut serta benar-benar miliknya sendiri. |
-| **Attention** | Banyak mahasiswa langsung mengetik paragraf panjang atau menyalin kerangka mentah dari AI. Akibatnya, argumen melebar, alur meloncat, dan draf yang terlihat rapi masih bisa menyimpan kesalahan serius seperti 9 temuan pada studi kasus `C-W01`. |
-| **Interest** | Tutorial `S-W01` memecah pembuatan kerangka menjadi 6 langkah terukur selama 40 menit dengan aturan tegas: Langkah 1 sampai 5 dikerjakan mandiri tanpa AI untuk menghasilkan `Outline v1`, baru Langkah 6 memakai AI sebagai pelatih kritik (`P-W01`) menuju `Outline v2`. |
-| **Desire** | Pengguna menghasilkan kerangka yang sudah memiliki 1 tesis tegas, minimal 3 klaim pendukung, 1 argumen tandingan, dan rencana sumber nyata yang dicek keberadaannya, sekaligus mampu menjelaskan isi argumennya sendiri tanpa layar AI. |
-| **Action** | Mengajak peserta showcase mencoba langsung Latihan mandiri Opsi A atau Opsi B selama 5 menit (mempersempit pertanyaan mentah dan menulis 1 kalimat tesis sementara), lalu memberi masukan melalui Issue atau komentar PR #44. |
+| **Target** | Mahasiswa S1 tahun 1 sampai 3 yang sedang menyusun esai atau makalah pendek (800 sampai 1.500 kata) dan ingin tulisannya tetap runtut serta benar-benar lahir dari penalarannya sendiri. |
+| **Attention** | Banyak mahasiswa langsung mengetik paragraf panjang atau menyalin kerangka mentah dari AI tanpa tesis tegas. Masalah akademiknya jelas: draf yang tampak rapi di permukaan ternyata masih bisa menyimpan kesalahan serius seperti 9 temuan pada studi kasus `C-W01` dan keluhan sitasi meleset dari wawancara `R01-R03`. |
+| **Interest** | Tutorial `S-W01` mengembalikan latihan berpikir aktif (*retrieval practice*) dan struktur argumen Toulmin lewat 6 langkah terukur selama 40 menit: Langkah 1 sampai 5 wajib dikerjakan mandiri tanpa AI untuk membentuk `Outline v1`, baru Langkah 6 memakai AI sebagai pelatih kritik (`P-W01`) menuju `Outline v2`. |
+| **Desire** | Pengguna menghasilkan kerangka yang sudah memiliki 1 tesis tegas, minimal 3 klaim pendukung, 1 argumen tandingan, dan rencana sumber nyata yang dicek keberadaannya, sekaligus mampu menjelaskan alasan tiap revisinya tanpa bergantung pada layar AI. |
+| **Action** | Mengajak peserta showcase mencoba langsung paket Writing Agent (Mode Coach dan Mode Review) serta Latihan mandiri Opsi A di `S-W01` untuk mempersempit pertanyaan mentah dan menulis 1 tesis tegas tanpa AI, lalu mengirim masukan melalui komentar PR #44 atau GitHub Discussions. |
 
 ## Peragaan penggunaan, hasil uji, perubahan, dan keterbatasan
 
-1. **Peragaan penggunaan artefak (siklus PUDAL tahap Decide):** Menampilkan transisi nyata dari pertanyaan mentah *"Bagaimana dampak penggunaan generative AI bagi mahasiswa di kampus?"* menjadi pertanyaan spesifik yang dapat diperdebatkan, dilanjutkan tabel pemetaan klaim-penalaran-bukti, kerangka `Outline v1`, serta tabel keputusan revisi menuju `Outline v2` (menerima pemisahan fokus Argumen 1 dan Argumen 2, serta menolak usulan subbab sejarah AI karena tidak menjawab pertanyaan penelitian).
+1. **Peragaan penggunaan artefak (siklus PUDAL tahap Decide):** Dalam presentasi gabungan Tim 05 dan Tim 06 (Slide 5: empat alat kerja Writing Agent), saya menjelaskan peran `S-W01` yang menyusun kerangka berangkat dari pertanyaan penelitian, bukan sekadar dari judul. Peragaan memperlihatkan transisi dari pertanyaan mentah *"Bagaimana dampak penggunaan generative AI bagi mahasiswa di kampus?"* menjadi pertanyaan spesifik yang dapat diperdebatkan, dilanjutkan tabel pemetaan klaim-penalaran-bukti, kerangka `Outline v1`, serta keputusan revisi ke `Outline v2` (menerima pemisahan fokus Argumen 1 dan Argumen 2, serta menolak usulan subbab sejarah AI karena melebar dari pertanyaan penelitian).
 2. **Hasil uji dan perubahan nyata:** Pada uji pengguna lintas tema bersama `U01 (Tim 03)` selama 35 menit tanpa AI, penguji meraih skor rubrik mandiri 15 dari 16. Namun, `U01` sempat bingung membedakan kolom "penalaran penghubung" di Langkah 3 dengan "rencana bukti" di Langkah 4. Berangkat dari temuan tersebut, Langkah 3 direvisi dengan menambahkan penegasan untuk menulis alasan logis dulu tanpa judul jurnal sebelum masuk ke Langkah 4. Setelah peer review dari Omerio (Tim 06), identitas penguji juga dianonimkan menjadi `U01 (Tim 03)` dan tautan PR #44 dilengkapi.
-3. **Dampak dan keterbatasan:** Tutorial ini menjembatani pemahaman konsep (`K-W01`, `K-W02`) dengan tahap uji kritik (`P-W01`) dan revisi paragraf (`S-W02`). Keterbatasan utamanya adalah contoh baru diuji pada satu skenario esai pendek sekitar 1.000 kata dan satu penguji eksternal, sehingga efektivitasnya pada karya panjang seperti skripsi atau bidang non-esai belum teruji langsung.
+3. **Dampak dan keterbatasan:** Tutorial ini menjembatani pemahaman konsep (`K-W01`, `K-W02`) dengan tahap uji kritik (`P-W01`) dan revisi paragraf (`S-W02`). Keterbatasan utamanya adalah contoh praktikum `S-W01` baru diuji pada satu skenario esai pendek sekitar 1.000 kata dan satu penguji eksternal, sehingga efektivitasnya pada karya panjang seperti proposal atau skripsi belum teruji langsung.
 
 ## Peran II, CI, dan AI
 
 - **Individual Intelligence (II):** Penulis merumuskan sendiri langkah praktikum, menyusun contoh `Outline v1`, memverifikasi tautan serta DOI sumber asli, dan memutuskan sendiri saran mana yang diterima atau ditolak saat membuat `Outline v2`.
-- **Collective Intelligence (CI):** Penyelarasan alur bersama Ketua Tim 05 (`learning-paths/03-academic-writing.qmd` dan `C-W01`), uji coba oleh `U01 (Tim 03)` yang mengungkap celah instruksi Langkah 3, serta peer review timbal balik dengan Omerio (Tim 06) yang memperbaiki aspek privasi dan kelengkapan dokumentasi.
+- **Collective Intelligence (CI):** Penyelarasan alur bersama Tim 05 dan Tim 06 (`learning-paths/03-academic-writing.qmd`, `C-W01`, dan presentasi Writing Agent), uji coba oleh `U01 (Tim 03)` yang mengungkap celah instruksi Langkah 3, serta peer review timbal balik dengan Omerio (Tim 06) pada PR #44 dan PR #42.
 - **Artificial Intelligence (AI):** Dipakai secara terbatas sebagai asisten perapian struktur draf, pembuat variasi soal latihan, dan pelatih kritik struktur pada Langkah 6, tanpa menggantikan posisi argumen maupun verifikasi sumber oleh manusia.
 
 ## Catatan pertanyaan dan saran dari tim lain
 
-Sesi presentasi langsung *Academic Commons Showcase* Minggu 3 dijalankan bersama Tim 05 dan Tim 06. Catatan pertanyaan panel dari sesi langsung akan ditambahkan pada bagian ini segera setelah sesi berlangsung.
+Sesi *Academic Commons Showcase* dijalankan bersama Tim 05 dan Tim 06 untuk memperagakan paket Writing Agent (termasuk `S-W01` pada bagian Skills dan Prompt serta demo langsung). Berikut rangkuman pertanyaan substantif, saran perbaikan, dan tindak lanjut yang dicatat dari sesi showcase serta jejak review lintas tim:
 
-Sebagai bagian dari jejak umpan balik yang sudah masuk sebelum sesi showcase (dari review lintas tim dan uji pengguna):
-
-- **Pertanyaan dan masukan yang muncul:** (1) Apakah pencantuman nama penguji eksternal tetap aman jika sudah mendapat izin lisan? (2) Bagaimana cara menghindari tumpang tindih antara penulisan penalaran penghubung dan pencarian bukti bagi mahasiswa pemula?
-- **Jawaban dan tindak lanjut:** (1) Sesuai masukan reviewer Tim 06 dan aturan privasi kelas, identitas penguji tetap wajib disamarkan menjadi `U01 (Tim 03)` meskipun ada izin, dan revisi sudah diterapkan di PR #44. (2) Instruksi Langkah 3 sudah diperjelas agar pengguna memisahkan proses menulis alasan logis dari pencarian sumber di Langkah 4, dan ke depan akan diuji ulang pada minimal 1 penguji tambahan dari tema berbeda.
+- **Pertanyaan 1 (dari peserta tim lain saat sesi tanya-jawab):** Jika mahasiswa pemula diminta menyusun `Outline v1` selama 40 menit tanpa AI sama sekali di Langkah 1 sampai 5, bukannya tetap berisiko buntu di awal lalu kembali menyalin kerangka instan dari AI?
+  - **Jawaban:** `S-W01` sengaja memecah proses menjadi 5 langkah kecil berbatas waktu singkat (5 sampai 10 menit per langkah) yang masing-masing punya indikator *tanda berhasil*, contoh konkret perubahan pertanyaan, serta tabel kesalahan umum. Dengan pemecahan bertahap seperti itu, pengguna tidak menghadapi halaman kosong tanpa arah dan cukup menandai klaim yang belum ketemu sumbernya di Langkah 4 agar bisa dicek lebih lanjut tanpa mengarang sitasi.
+- **Pertanyaan 2 (dari peserta tim lain saat sesi tanya-jawab):** Contoh yang dipakai di `S-W01` adalah esai pendek sekitar 1.000 kata. Apakah 6 langkah ini tetap bisa dipakai untuk makalah panjang atau laporan penelitian yang punya banyak bab?
+  - **Jawaban:** Secara jujur saya jelaskan keterbatasannya bahwa contoh di `S-W01` memang baru diuji pada esai pendek sekitar 1.000 kata. Untuk dokumen panjang seperti laporan penelitian atau proposal tugas akhir, urutan langkahnya tetap relevan jika diterapkan berulang per bab atau per subbagian utama, bukan dipaksakan ke dalam satu tabel outline tunggal.
+- **Saran perbaikan dari tim lain dan review lintas tim:**
+  1. Menambahkan blok templat tabel kosong siap salin pada Langkah 3 dan Langkah 4 agar mahasiswa pemula langsung melihat batas antara kolom alasan logis dan kolom sumber rujukan tanpa perlu membaca ulang contoh panjang.
+  2. Menguji ulang revisi kalimat pada Langkah 3 bersama minimal satu penguji tambahan dari tema berbeda dengan topik non-esai opini, misalnya makalah kajian literatur atau laporan analisis.
+  3. Menjaga konsistensi anonimisasi penguji (`U01`, Tim 03) di seluruh dokumentasi terbuka sesuai masukan reviewer Tim 06 pada PR #44.
+- **Tindak lanjut:** Perbaikan anonimisasi dan penegasan pembeda Langkah 3 dengan Langkah 4 sudah masuk pada commit final PR #44 (status `reviewed`). Usulan templat tabel siap salin serta rencana uji ulang pada penguji tambahan dicatat sebagai agenda pemeliharaan `S-W01` untuk iterasi pengembangan berikutnya bersama Tim 05 dan Tim 06.

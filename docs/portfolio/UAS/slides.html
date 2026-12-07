@@ -11,8 +11,8 @@
   <meta name="generator" content="quarto-1.10.18">
 
   <meta name="author" content="Nathanael Louis Cahyono (18225015)">
-  <meta name="dcterms.date" content="2026-12-06">
-  <title>Portfolio KIPP-2 – Artefak S-W01: Membuat Outline dari Pertanyaan Penelitian</title>
+  <meta name="dcterms.date" content="2026-12-07">
+  <title>Portfolio KIPP-2 – Artefak S-W01: Menjaga Nalar Argumen sebelum Membuka AI</title>
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, minimal-ui">
@@ -37,7 +37,7 @@
       vertical-align: middle;
     }
   </style>
-  <link rel="stylesheet" href="../../site_libs/revealjs/dist/theme/quarto-0427d8d92a431aa6a6430e53ec02a470.css">
+  <link rel="stylesheet" href="../../site_libs/revealjs/dist/theme/quarto-2740581606dc327e82f18f789b69d8a0.css">
   <link href="../../site_libs/revealjs/plugin/quarto-line-highlight/line-highlight.css" rel="stylesheet">
   <link href="../../site_libs/revealjs/plugin/reveal-menu/menu.css" rel="stylesheet">
   <link href="../../site_libs/revealjs/plugin/reveal-menu/quarto-menu.css" rel="stylesheet">
@@ -130,14 +130,17 @@
       margin-right: 0; 
     }
   </style>
+  <script src="../../site_libs/quarto-diagram/mermaid.min.js"></script>
+  <script src="../../site_libs/quarto-diagram/mermaid-init.js"></script>
+  <link href="../../site_libs/quarto-diagram/mermaid.css" rel="stylesheet">
 </head>
 <body class="quarto-light">
   <div class="reveal">
     <div class="slides">
 
-<section id="title-slide" class="quarto-title-block center">
-  <h1 class="title">Artefak S-W01: Membuat Outline dari Pertanyaan Penelitian</h1>
-  <p class="subtitle">UAS KIPP Triune Academic Commons · Tim 05 (Tema 03: AI for Academic Writing)</p>
+<section id="title-slide" data-background-color="#1B3A5C" class="quarto-title-block center">
+  <h1 class="title">Artefak S-W01: Menjaga Nalar Argumen sebelum Membuka AI</h1>
+  <p class="subtitle">Pesan TAIDA 5 Menit (Fokus: Problem Akademik) · Tim 05, Tema 03</p>
 
 <div class="quarto-title-authors">
 <div class="quarto-title-author">
@@ -147,204 +150,221 @@ Nathanael Louis Cahyono (18225015)
 </div>
 </div>
 
-  <p class="date">2026-12-06</p>
+  <p class="date">2026-12-07</p>
 </section>
-<section id="target-attention-masalah-nyata-mahasiswa-s1" class="slide level2">
-<h2>Target &amp; Attention: Masalah Nyata Mahasiswa S1</h2>
-<p><strong>Target pengguna:</strong> Mahasiswa S1 (tahun 1 sampai 3) yang menyusun esai atau makalah pendek (800 sampai 1.500 kata).</p>
-<p><strong>Masalah yang sering terjadi:</strong></p>
+<section id="problem-akademik-dan-target-s-w01" class="slide level2 smaller" data-background-color="#F8FAFC">
+<h2>Problem Akademik dan Target S-W01</h2>
+<div class="cell" data-reveal="true" data-layout-align="default">
+<div class="cell-output-display">
+<div>
+<p></p><figure class=""><p></p>
+<div>
+<pre class="mermaid mermaid-js">flowchart LR
+  A["Tugas Esai S1"] --&gt; B["Prompt Kerangka&lt;br/&gt;AI Instan"]
+  B --&gt; C["Kesenjangan:&lt;br/&gt;Nalar dan Bukti Rapuh"]
+  C -.-&gt; D["Target: Outline v1&lt;br/&gt;Mandiri (40 Menit)"]
+  D --&gt; E["AI sebagai&lt;br/&gt;Pelatih Kritik"]
+</pre>
+</div>
+<p></p></figure><p></p>
+</div>
+</div>
+</div>
 <ul>
-<li>Langsung mengetik paragraf panjang atau menyalin kerangka mentah dari AI tanpa tesis tegas.</li>
-<li>Isi tulisan mudah melebar, alur meloncat, dan klaim tidak punya rencana bukti nyata.</li>
-<li>Bukti dari Tema 03:
-<ul>
-<li>Wawancara <code>R01</code>, <code>R02</code>, <code>R03</code> (Tim 06): sulit mencari sumber pas dan risiko sitasi karangan AI.</li>
-<li>Kasus <code>C-W01</code>: draf AI yang tampak rapi ternyata menyimpan <strong>9 kesalahan serius</strong>.</li>
-<li>Kondisi awal penguji <code>U01</code>: terbiasa langsung membuat daftar subbab umum tanpa tesis dan argumen tandingan.</li>
-</ul></li>
+<li><strong>Problem akademik:</strong> menyalin kerangka AI menggerus nalar, argumen, dan integritas sumber.</li>
+<li>Kerangka instan terlihat rapi, tetapi rentan melebar dan memuat sitasi keliru.</li>
+<li><strong>Target S-W01:</strong> mahasiswa S1 menyusun Outline v1 mandiri dalam 40 menit.</li>
+<li>Hasilnya memuat tesis tegas, tiga klaim, sanggahan, dan rencana bukti nyata.</li>
 </ul>
+<aside class="notes">
+<p>Halo semuanya, saya Nathanael dari Tim 05 Tema Academic Writing. Presentasi ini mengangkat satu problem akademik yang makin sering terjadi saat mahasiswa S1 mengerjakan esai 800 sampai 1.500 kata. Ketika menghadapi halaman kosong, banyak mahasiswa langsung meminta chatbot AI membuatkan kerangka tulisan lalu menyalinnya begitu saja. Di permukaan kerangkanya memang terlihat rapi, tetapi secara akademik fondasinya rapuh: penulis tidak melatih penalarannya sendiri, klaim tidak punya rencana bukti yang dicek, dan referensinya rawan keliru. Untuk menutup kesenjangan ini, saya menyusun artefak S-W01 dengan target yang jelas bagi mahasiswa S1 tahun pertama hingga ketiga. Setelah mengikuti S-W01 selama 40 menit, mahasiswa mampu menyusun Outline v1 secara mandiri yang sudah memuat satu tesis tegas, minimal tiga klaim pendukung, satu argumen tandingan, serta rencana sumber nyata, baru setelah itu melibatkan AI sebagai pelatih kritik.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
 </section>
-<section id="posisi-s-w01-dalam-alur-belajar-tema-03-pudal" class="slide level2">
-<h2>Posisi S-W01 dalam Alur Belajar Tema 03 (PUDAL)</h2>
-<p>Artefak <strong><code>S-W01</code> (<code>03.02.01</code>)</strong> mengisi <strong>Sesi 2 tahap Decide (40 menit)</strong> sebelum pengguna memakai prompt AI.</p>
-<table class="caption-top">
-<colgroup>
-<col style="width: 33%">
-<col style="width: 33%">
-<col style="width: 33%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>Tahap PUDAL</th>
-<th>Artefak</th>
-<th>Aktivitas Pengguna</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>Perceive</td>
-<td><code>C-W01</code></td>
-<td>Mengenali bahaya draf instan AI</td>
-</tr>
-<tr class="even">
-<td>Understand</td>
-<td><code>K-W01</code>, <code>K-W02</code></td>
-<td>Memahami struktur argumen, sitasi, dan batas AI</td>
-</tr>
-<tr class="odd">
-<td><strong>Decide</strong></td>
-<td><strong><code>S-W01</code> -&gt; <code>P-W01</code></strong></td>
-<td><strong>Susun <code>Outline v1</code> mandiri tanpa AI -&gt; uji kritik ke <code>Outline v2</code></strong></td>
-</tr>
-<tr class="even">
-<td>Act</td>
-<td><code>S-W02</code>, <code>P-W02</code></td>
-<td>Menulis draf dan merevisi koherensi paragraf</td>
-</tr>
-<tr class="odd">
-<td>Learn</td>
-<td><code>C-W01</code>, <code>K-W02</code></td>
-<td>Mengisi tabel jejak perbaikan dan review teman</td>
-</tr>
-</tbody>
-</table>
-<p><em>Aturan kunci Tema 03:</em> selalu kerjakan Skill (<code>S</code>) mandiri dulu sebelum meminta kritik Prompt (<code>P</code>).</p>
+<section id="akar-problem-ai-instan-vs-triune" class="slide level2 smaller" data-background-color="#F8FAFC">
+<h2>Akar Problem: AI Instan vs Triune</h2>
+<div class="columns">
+<div class="column" style="width:50%;">
+<div class="cell" data-reveal="true" data-layout-align="default">
+<div class="cell-output-display">
+<div>
+<p></p><figure class=""><p></p>
+<div>
+<pre class="mermaid mermaid-js">flowchart TD
+  S["Pertanyaan Esai"] --&gt; A1["Jalur AI Instan"]
+  S --&gt; T1["Jalur Triune"]
+  A1 --&gt; A2["Lewati Retrieval&lt;br/&gt;Practice dan Toulmin"]
+  A2 --&gt; A3["Risiko: 9 Kesalahan&lt;br/&gt;Draf (C-W01)"]
+  T1 --&gt; T2["Susun Mandiri, Kritik&lt;br/&gt;AI, Cek Sumber"]
+  T2 --&gt; T3["Argumen Utuh&lt;br/&gt;dan Terverifikasi"]
+</pre>
+</div>
+<p></p></figure><p></p>
+</div>
+</div>
+</div>
+</div><div class="column" style="width:50%;">
+<ul>
+<li>Prompt instan memotong <em>retrieval practice</em> yang membangun pemahaman jangka panjang.</li>
+<li>Tanpa kerangka Toulmin, klaim kehilangan penalaran penghubung dan rencana bukti.</li>
+<li>Wawancara R01 sampai R03 mencatat sitasi AI meleset dari jurnal asli.</li>
+<li>Kasus <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/2">C-W01</a> menemukan sembilan kesalahan serius pada satu draf AI.</li>
+</ul>
+</div></div>
+<aside class="notes">
+<p>Mengapa meminta kerangka langsung dari AI menjadi problem akademik yang tidak boleh dianggap sepele? Ada tiga akar persoalannya. Pertama, penelitian Roediger dan Karpicke tahun 2006 tentang retrieval practice membuktikan bahwa pemahaman jangka panjang lahir dari usaha aktif menyusun gagasan sendiri, bukan sekadar membaca teks jadi dari mesin. Kedua, merujuk kerangka Toulmin dari Purdue OWL, struktur karya ilmiah bukan sekadar daftar topik, melainkan keterkaitan utuh antara klaim, bukti, penalaran penghubung, dan sanggahan. Bukti lapangan di Tema 03 memperkuat risiko ini. Wawancara dengan R01 sampai R03 memperlihatkan keluhan sitasi AI yang meleset dari jurnal asli, sementara studi kasus C-W01 menemukan sembilan kesalahan serius pada satu draf AI yang tampak mulus. Jalur Triune Intelligence membalik polanya: manusia menyusun argumen dulu, AI mengkritik, lalu manusia memverifikasi sumber sesuai pedoman UNESCO 2023.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
 </section>
-<section id="interest-solusi-6-langkah-praktikum-s-w01" class="slide level2 scrollable">
-<h2>Interest: Solusi 6 Langkah Praktikum S-W01</h2>
-<p><strong>Langkah 1 sampai 5 wajib dikerjakan tanpa bantuan AI (40 menit):</strong></p>
-<ol type="1">
-<li><strong>Persempit pertanyaan penelitian (5 menit):</strong> ubah pertanyaan umum menjadi pertanyaan yang dapat diperdebatkan.</li>
-<li><strong>Tetapkan pembaca, batas, dan tesis (8 menit):</strong> tulis 1 sampai 2 kalimat posisi tegas, hindari kalimat netral.</li>
-<li><strong>Pecah tesis jadi argumen (10 menit):</strong> minimal 3 klaim pendukung, penalaran penghubung logis, dan 1 argumen tandingan.</li>
-<li><strong>Petakan rencana bukti (7 menit):</strong> cek ketersediaan sumber nyata di Google Scholar atau portal kampus.</li>
-<li><strong>Susun <code>Outline v1</code> (10 menit):</strong> lengkapi kalimat inti (<em>topic sentence</em>) dari Pendahuluan sampai Kesimpulan.</li>
-<li><strong>Uji kritik di <code>P-W01</code> -&gt; <code>Outline v2</code>:</strong> AI hanya memberi pertanyaan kritis, manusia memutuskan saran diterima atau ditolak.</li>
-</ol>
+<section id="mekanisme-s-w01-enam-langkah-outline" class="slide level2 smaller" data-background-color="#F8FAFC">
+<h2>Mekanisme S-W01: Enam Langkah Outline</h2>
+<div class="cell" data-reveal="true" data-layout-align="default">
+<div class="cell-output-display">
+<div>
+<p></p><figure class=""><p></p>
+<div>
+<pre class="mermaid mermaid-js">flowchart LR
+  M["Langkah 1-5&lt;br/&gt;Tanpa AI"] --&gt; O1["Outline v1&lt;br/&gt;Mandiri"]
+  O1 --&gt; P["AI Coach P-W01&lt;br/&gt;(Langkah 6)"]
+  P --&gt; V["Verifikasi Manusia:&lt;br/&gt;Terima atau Tolak"]
+  V --&gt; O2["Outline v2&lt;br/&gt;Siap Draf"]
+  O2 --&gt; R["Lanjut ke&lt;br/&gt;S-W02"]
+</pre>
+</div>
+<p></p></figure><p></p>
+</div>
+</div>
+</div>
+<ul>
+<li>Langkah 1 sampai 5 wajib mandiri tanpa AI membentuk Outline v1.</li>
+<li>Setiap klaim dipasangkan dengan alasan logis dan cek sumber nyata.</li>
+<li>Langkah 6 memakai P-W01 sebagai pengkritik, bukan penulis ulang esai.</li>
+<li><strong>Contoh keputusan:</strong> menolak usulan subbab sejarah AI yang melebar.</li>
+</ul>
+<aside class="notes">
+<p>Untuk menjawab problem akademik tadi secara konkret, artefak S-W01 mengisi tahap Decide pada Alur Belajar Tema 03 lewat enam langkah berurutan. Lima langkah pertama wajib dikerjakan mandiri tanpa AI selama 40 menit: mempersempit pertanyaan penelitian agar bisa diperdebatkan, menetapkan pembaca dan tesis tegas, memecah tesis menjadi minimal tiga klaim plus satu argumen tandingan, mengecek ketersediaan sumber asli di Google Scholar, lalu merangkai kalimat inti menjadi Outline v1. AI baru masuk pada Langkah 6 melalui prompt P-W01 sebagai pelatih kritik, sementara keputusan akhir tetap di tangan penulis. Pada uji internal saya untuk esai 1.000 kata, saya menerima pemisahan fokus Argumen 1 soal proses belajar dan Argumen 2 soal mutu draf, tetapi menolak usulan menambah subbab sejarah AI sejak 1950 karena melebar dari pertanyaan penelitian.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
 </section>
-<section id="landasan-konsep-referensi-terverifikasi" class="slide level2">
-<h2>Landasan Konsep &amp; Referensi Terverifikasi</h2>
-<p>Seluruh prinsip praktikum di <code>S-W01</code> bertumpu pada rujukan yang dibuka dan dicek langsung tautan atau DOI-nya:</p>
+<section id="bukti-uji-revisi-dan-batasan" class="slide level2 smaller" data-background-color="#F8FAFC">
+<h2>Bukti Uji, Revisi, dan Batasan</h2>
+<div class="columns">
+<div class="column" style="width:48%;">
+<div class="cell" data-reveal="true" data-layout-align="default">
+<div class="cell-output-display">
+<div>
+<p></p><figure class=""><p></p>
+<div>
+<pre class="mermaid mermaid-js">flowchart TD
+  U1["1. Uji Internal dan&lt;br/&gt;U01 Tim 03 (15/16)"] --&gt; R1["2. Revisi Langkah 3:&lt;br/&gt;Alasan vs Sumber"]
+  R1 --&gt; PR["3. Peer Review Tim 06&lt;br/&gt;(PR 44: Anonimisasi)"]
+  PR --&gt; QG["4. Validasi Lokal PASS&lt;br/&gt;(Status Reviewed)"]
+</pre>
+</div>
+<p></p></figure><p></p>
+</div>
+</div>
+</div>
+</div><div class="column" style="width:52%;">
 <ul>
-<li><strong>Kerangka Toulmin (Purdue OWL, t.t.):</strong> menghubungkan klaim, bukti, penalaran penghubung (<em>warrant</em>), pembatas, dan sanggahan.</li>
-<li><strong>Retrieval Practice (Roediger &amp; Karpicke, 2006):</strong> menyusun gagasan sendiri di <code>Outline v1</code> melatih pemahaman aktif dibanding membaca pasif hasil AI.</li>
-<li><strong>Pendekatan Berpusat pada Manusia (Miao &amp; Holmes, UNESCO 2023):</strong> menjaga kendali manusia, transparansi penggunaan AI, dan kewajiban verifikasi.</li>
-<li><strong>Integrasi Internal:</strong> selaras dengan <code>learning-paths/03-academic-writing.qmd</code> dan studi kasus <code>C-W01</code>.</li>
+<li>Uji eksternal U01 (Tim 03) meraih skor 15 dari 16.</li>
+<li>Revisi Langkah 3 memperjelas batas alasan logis dan rencana sumber.</li>
+<li>Review Tim 06 (<a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/44">PR #44</a>) memastikan anonimisasi penguji dan privasi.</li>
+<li><strong>Batasan jujur:</strong> baru diuji satu penguji pada skenario esai pendek.</li>
 </ul>
+</div></div>
+<aside class="notes">
+<p>Agar solusi ini benar-benar teruji secara akademik dan bukan sekadar teori, S-W01 melewati uji nyata dan pemeriksaan lintas tim. Pada 6 Desember 2026, penguji luar tema yaitu U01 dari Tim 03 menjalankan Langkah 1 sampai 5 pada Opsi A tanpa AI selama 35 menit dan meraih skor rubrik 15 dari 16. Namun saya melihat U01 sempat bingung membedakan kolom penalaran penghubung di Langkah 3 dengan rencana bukti di Langkah 4, sehingga saya menambahkan kalimat penegasan di Langkah 3 agar menulis alasan logis dulu tanpa judul jurnal. Selanjutnya, peer review dari Omerio Tim 06 di PR 44 meminta penguji tetap dianonimkan demi privasi, dan saya pun memberi review balik pada PR 42 S-W02 hingga final. Setelah disetujui, S-W01 berstatus reviewed dan seluruh skrip validasi lokal lulus PASS. Secara jujur, keterbatasannya baru diuji satu penguji pada satu skenario esai pendek dan PR 44 menunggu merge pengelola.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
 </section>
-<section id="demonstrasi-dari-pertanyaan-mentah-ke-outline-v1" class="slide level2">
-<h2>Demonstrasi: Dari Pertanyaan Mentah ke Outline v1</h2>
-<p><strong>Contoh skenario esai pendek (~1.000 kata):</strong></p>
+<section id="mulai-dalam-15-menit-dan-kolaborasi" class="slide level2 smaller" data-background-color="#F8FAFC">
+<h2>Mulai dalam 15 Menit dan Kolaborasi</h2>
+<div class="cell" data-reveal="true" data-layout-align="default">
+<div class="cell-output-display">
+<div>
+<p></p><figure class=""><p></p>
+<div>
+<pre class="mermaid mermaid-js">flowchart LR
+  B["1. Buka S-W01&lt;br/&gt;(PR 44)"] --&gt; C["2. Coba Opsi A&lt;br/&gt;Tanpa AI"]
+  C --&gt; V["3. Cek Sumber&lt;br/&gt;dan Rubrik"]
+  V --&gt; K["4. Uji Kritik&lt;br/&gt;ke P-W01"]
+  K --&gt; F["5. Kirim Masukan&lt;br/&gt;di GitHub"]
+</pre>
+</div>
+<p></p></figure><p></p>
+</div>
+</div>
+</div>
 <ul>
-<li><strong>Pertanyaan mentah:</strong> <em>“Bagaimana dampak penggunaan generative AI bagi mahasiswa di kampus?”</em></li>
-<li><strong>Hasil Langkah 1:</strong> <em>“Kapan penggunaan generative AI dapat dibenarkan dalam tugas akademik mahasiswa S1 yang bertujuan melatih kemampuan bernalar?”</em></li>
-<li><strong>Struktur <code>Outline v1</code> yang dihasilkan:</strong>
-<ul>
-<li><strong>Tesis:</strong> bedakan bantuan AI menurut tujuan tugas (pendamping kritik untuk latihan penalaran, lebih luas pada tugas teknis dengan verifikasi manusia).</li>
-<li><strong>Argumen 1:</strong> proses belajar butuh usaha aktif (<em>retrieval practice</em>, Roediger &amp; Karpicke 2006).</li>
-<li><strong>Argumen 2:</strong> kualitas draf instan berbeda dengan kemampuan menulis mandiri (9 kesalahan pada <code>C-W01</code>).</li>
-<li><strong>Argumen 3:</strong> pembagian peran proporsional menjaga tanggung jawab intelektual (UNESCO 2023).</li>
-<li><strong>Argumen Tandingan:</strong> keberatan soal kesulitan memulai tulisan dijawab dengan dukungan bertahap (<em>scaffolding</em>).</li>
-</ul></li>
+<li>Buka artefak S-W01 di <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/44">PR #44</a> lalu pilih Latihan Opsi A.</li>
+<li>Jalankan Langkah 1 dan 2 selama 15 menit tanpa AI.</li>
+<li>Nilai kerangkamu memakai rubrik S-W01 (target minimal 12 dari 16).</li>
+<li>Kirim masukan perbaikan lewat <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/44">PR #44</a> atau <a href="https://github.com/azral1962/kipp-triune-academic-commons/discussions">Discussions</a>.</li>
 </ul>
-</section>
-<section id="keputusan-manusia-outline-v1-menuju-outline-v2" class="slide level2">
-<h2>Keputusan Manusia: Outline v1 menuju Outline v2</h2>
-<p>AI berperan sebagai pengkritik di Langkah 6, tetapi keputusan akhir tetap dicatat oleh penulis:</p>
-<table class="caption-top">
-<colgroup>
-<col style="width: 33%">
-<col style="width: 33%">
-<col style="width: 33%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>Masukan Saat Uji Outline</th>
-<th>Keputusan</th>
-<th>Alasan Manusia</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>Argumen 1 dan Argumen 2 berisiko terasa mirip karena sama-sama membahas ketergantungan AI</td>
-<td><strong>Diterima</strong></td>
-<td>Fokus dipisahkan tegas: Argumen 1 soal <strong>proses belajar</strong>, Argumen 2 soal <strong>mutu draf</strong></td>
-</tr>
-<tr class="even">
-<td>Tambah subbab sejarah perkembangan AI sejak 1950 di Pendahuluan</td>
-<td><strong>Ditolak</strong></td>
-<td>Tidak menjawab pertanyaan penelitian dan menghabiskan jatah kata esai 1.000 kata</td>
-</tr>
-</tbody>
-</table>
-<p><em>Desire:</em> mahasiswa punya kerangka yang terverifikasi, paham isinya sendiri, dan siap menjelaskan alasan tiap revisi.</p>
-</section>
-<section id="bukti-uji-internal-uji-pengguna-eksternal-u01" class="slide level2">
-<h2>Bukti Uji Internal &amp; Uji Pengguna Eksternal (U01)</h2>
-<p><strong>1. Uji Internal (Pembuat):</strong></p>
-<ul>
-<li>Menjalankan langsung Langkah 1 sampai 6 pada contoh esai 1.000 kata.</li>
-<li>Hasil revisi: memisahkan fokus Argumen 1 dan Argumen 2 agar tidak tumpang tindih.</li>
-</ul>
-<p><strong>2. Uji Pengguna Eksternal (6 Desember 2026):</strong></p>
-<ul>
-<li><strong>Penguji:</strong> <code>U01 (Tim 03, Tema AI for Literature Research)</code>.</li>
-<li><strong>Tugas:</strong> Latihan mandiri Opsi A (kuliah daring vs tatap muka), Langkah 1 sampai 5 tanpa AI selama 35 menit.</li>
-<li><strong>Skor rubrik mandiri:</strong> <strong>15 dari 16</strong> (Fokus 4, Struktur 4, Rencana bukti 3, Argumen tandingan &amp; kemandirian 4).</li>
-<li><strong>Temuan lapangan:</strong> di awal Langkah 3, penguji sempat bingung membedakan kolom <em>“penalaran penghubung”</em> dan <em>“rencana bukti”</em> di Langkah 4.</li>
-<li><strong>Revisi nyata:</strong> menambahkan penegasan di Langkah 3 untuk menulis alasan logis dulu tanpa judul jurnal sebelum mencari sumber di Langkah 4.</li>
-</ul>
-</section>
-<section id="peer-review-lintas-tim-validasi-pr-44" class="slide level2">
-<h2>Peer Review Lintas Tim &amp; Validasi PR #44</h2>
-<p><strong>Review diterima dari Omerio Orlando Manalu (Tim 06) pada 6 Desember 2026 (<em>Request changes</em>):</strong></p>
-<ul>
-<li><strong>Blocker privasi:</strong> anonimkan penguji eksternal menjadi <code>U01 (Tim 03)</code> meskipun sudah ada izin.</li>
-<li><strong>Catatan minor:</strong> perbarui tautan PR <code>#44</code> dan seragamkan penyebutan nama reviewer menjadi “Omerio”.</li>
-<li><strong>Hasil:</strong> seluruh perbaikan dikirim di branch yang sama, disetujui (<em>Approved</em>), lalu status <code>S-W01</code> diselaraskan ke <code>reviewed</code> pada YAML, <code>ARTIFACT_REGISTER.csv</code>, dan <code>catalog.qmd</code>.</li>
-</ul>
-<p><strong>Kontribusi review balik &amp; validasi teknis:</strong></p>
-<ul>
-<li>Memberikan <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/42#pullrequestreview-6210138547">review konstruktif</a> untuk <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/42">PR #42 (<code>S-W02</code>)</a> Tim 06 (sinkronisasi YAML, koherensi antarparagraf, tautan <code>P-W02</code>, dan rubrik), yang telah diperbaiki penulisnya hingga versi final.</li>
-<li>Validasi lokal: <code>build_catalog.py</code>, <code>check_artifacts.py</code>, dan <code>check_portal.py</code> seluruhnya <strong>PASS</strong> (PR <code>#44</code> tanpa konflik, menunggu persetujuan workflow &amp; merge maintainer).</li>
-</ul>
-</section>
-<section id="peran-ii-ci-ai-keterbatasan-etika" class="slide level2">
-<h2>Peran II, CI, AI, Keterbatasan, &amp; Etika</h2>
-<p><strong>Pembagian Triune Intelligence pada <code>S-W01</code>:</strong></p>
-<ul>
-<li><strong>Individual Intelligence (II):</strong> merumuskan langkah, menyusun contoh <code>Outline v1</code>, cek DOI sumber asli, dan memutuskan revisi <code>Outline v2</code>.</li>
-<li><strong>Collective Intelligence (CI):</strong> penyelarasan dengan Learning Path &amp; <code>C-W01</code> Tim 05, uji coba <code>U01 (Tim 03)</code>, dan peer review silang dengan Tim 06.</li>
-<li><strong>Artificial Intelligence (AI):</strong> asisten perapian struktur draf, variasi soal latihan, dan pelatih kritik Langkah 6 (bukan penulis tesis atau sumber sitasi).</li>
-</ul>
-<p><strong>Keterbatasan &amp; Privasi:</strong></p>
-<ul>
-<li>Baru diuji pada 1 skenario esai pendek (~1.000 kata) dan 1 penguji eksternal. Untuk skripsi atau karya panjang, langkah perlu diulang per bab.</li>
-<li>Tidak ada NIM orang lain, kontak, atau percakapan privat yang diunggah ke AI maupun GitHub.</li>
-</ul>
-</section>
-<section id="action-coba-sekarang-tautan-kontribusi" class="slide level2 scrollable">
-<h2>Action: Coba Sekarang &amp; Tautan Kontribusi</h2>
-<p><strong>Tantangan cepat 5 menit untuk audiens showcase:</strong></p>
-<ol type="1">
-<li>Pilih pertanyaan mentah Opsi A (<em>“Apakah kuliah daring lebih efektif dibandingkan kuliah tatap muka?”</em>).</li>
-<li>Jalankan Langkah 1 dan Langkah 2 tanpa AI: persempit menjadi 1 pertanyaan spesifik + 1 kalimat tesis tegas.</li>
-<li>Beri masukan atau saran perbaikan melalui kolom komentar PR <code>#44</code>.</li>
-</ol>
-<p><strong>Tautan bukti &amp; navigasi:</strong></p>
-<ul>
-<li>Pull Request Utama: <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/44">PR #44 (S-W01, status reviewed)</a></li>
-<li>Bukti Peer Review Lintas Tim: <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/42#pullrequestreview-6210138547">Review saya pada PR #42 (S-W02)</a></li>
-<li>Laporan Lengkap: <a href="../../portfolio/UAS/paper.html">Paper Artefak S-W01</a></li>
-<li>Indeks Portofolio: <a href="../../portfolio/UAS/index.html">Kembali ke Portfolio UAS</a></li>
-</ul>
+<div class="callout callout-tip no-icon callout-style-simple">
+<div class="callout-body">
+<div class="callout-content">
+<p>Tautan lanjutan: <a href="../../portfolio/UAS/paper.html">Paper TAIDA S-W01</a> · <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/42#pullrequestreview-6210138547">Review PR #42</a> · <a href="../../portfolio/UAS/index.html">Indeks Portfolio UAS</a></p>
+</div>
+</div>
+</div>
+<aside class="notes">
+<p>Sebagai langkah aksi, teman-teman bisa langsung mencoba S-W01 dalam 15 menit hari ini tanpa menunggu tugas besar. Pertama, buka berkas S-W01 pada PR 44 repositori KIPP Triune Academic Commons lalu pilih Latihan mandiri Opsi A tentang efektivitas kuliah daring dibanding kuliah tatap muka. Kedua, tutup dulu chatbot AI dan jalankan Langkah 1 serta Langkah 2 untuk mengubah pertanyaan umum menjadi satu pertanyaan spesifik plus satu kalimat tesis tegas. Ketiga, lengkapi pemetaan klaim dan cek sumber aslinya di Google Scholar, lalu ukur hasilnya dengan rubrik S-W01 dengan target minimal 12 dari 16 sebelum mengujinya ke P-W01. Terakhir, jika ada instruksi yang masih membingungkan atau saran contoh untuk bidang studi lain, tuliskan langsung di komentar PR 44 atau tab Discussions. Terima kasih, mari jaga nalar akademik kita sambil memanfaatkan AI secara bertanggung jawab.</p>
+<style type="text/css">
+        span.MJX_Assistive_MathML {
+          position:absolute!important;
+          clip: rect(1px, 1px, 1px, 1px);
+          padding: 1px 0 0 0!important;
+          border: 0!important;
+          height: 1px!important;
+          width: 1px!important;
+          overflow: hidden!important;
+          display:block!important;
+      }</style></aside>
 
 
 </section>
     </div>
   <div class="quarto-auto-generated-content" style="display: none;">
 <div class="footer footer-default">
-
+<p>KIPP Triune Academic Commons · Tim 05 · Artefak S-W01 (Problem Akademik)</p>
 </div>
 </div></div>
 
@@ -522,12 +542,12 @@ Nathanael Louis Cahyono (18225015)
         // The "normal" size of the presentation, aspect ratio will be preserved
         // when the presentation is scaled to fit different resolutions. Can be
         // specified using percentage units.
-        width: 1050,
+        width: 1280,
 
-        height: 700,
+        height: 720,
 
         // Factor of the display size that should remain empty around the content
-        margin: 0.1,
+        margin: 8.0e-2,
 
         math: {
           mathjax: 'https://cdn.jsdelivr.net/npm/mathjax@2.7.9/MathJax.js',
@@ -640,6 +660,11 @@ Nathanael Louis Cahyono (18225015)
               if (link.dataset.originalHref !== undefined) {
                 link.href = link.dataset.originalHref;
               }
+                // target, if specified
+                link.setAttribute("target", "_blank");
+                if (link.getAttribute("rel") === null) {
+                  link.setAttribute("rel", "noopener");
+                }
             }
           }
         function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
